@@ -56,3 +56,36 @@
 **updateLesson**
 `updates a lesson by id`
 `PUT /api/lesson/{id}`
+
+
+
+
+
+
+
+
+## TopicService.java
+
+**createTopic**
+` creates a topic for a lesson`
+`POST /api/course/{cid}/module/{mid}/lesson/{lid}/topic`
+
+**deleteTopic**
+`deletes a topic by id`
+`DELETE` /api/topic/{id}
+
+**findAllTopics**
+`retrieves all the topics`
+`GET /api/topic`
+
+**findTopicById**
+`retrieves a topic by id`
+`GET /api/topic/{id}`
+
+**findAllTopicsForLesson**
+`retrieves all topics for lesson`
+`GET /api/course/{cid}/module/{mid}/lesson/{lid}/topic`
+
+**updateTopic**
+`updates a topic by id`
+`PUT/api/topic/{id}`
